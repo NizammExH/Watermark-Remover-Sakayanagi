@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watermark Remover By Sakayanagi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="watermark.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Watermark Remover</h1>
+            <p>Hapus Watermark Pada Photo, Gratis Stabil Dan Cepat!</p>
+        </header>
+
+        <div class="main-card">
+            <h2 class="card-title"><i class="fas fa-water"></i> Upload Gambar</h2>
+            
+            <div class="upload-area" id="uploadArea">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h3>Seret & Lepaskan Gambar di Sini</h3>
+                <p>Atau klik untuk memilih file dari komputer Anda</p>
+                <p>Format yang didukung: JPG, PNG, WebP (Maks. 5MB)</p>
+                <button class="upload-btn" id="selectFileBtn">
+                    <i class="fas fa-folder-open"></i> Pilih File
+                </button>
+                <input type="file" id="fileInput" accept="image/*">
+            </div>
+
+            <div class="preview-container">
+                <div class="preview-box">
+                    <h3 class="preview-title"><i class="fas fa-image"></i> Gambar Asli</h3>
+                    <div class="image-container">
+                        <div class="no-image" id="originalPreviewPlaceholder">
+                            <i class="fas fa-image"></i>
+                            <p>Belum ada gambar</p>
+                        </div>
+                        <img id="originalPreview" style="display: none;">
+                    </div>
+                </div>
+                
+                <div class="preview-box">
+                    <h3 class="preview-title"><i class="fas fa-magic"></i> Hasil Setelah Dihapus</h3>
+                    <div class="image-container">
+                        <div class="no-image" id="resultPreviewPlaceholder">
+                            <i class="fas fa-magic"></i>
+                            <p>Hasil akan muncul di sini</p>
+                        </div>
+                        <img id="resultPreview" style="display: none;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-primary" id="removeWatermarkBtn" disabled>
+                    <i class="fas fa-trash-alt"></i> Delete Watermark
+                </button>
+                <button class="btn btn-secondary" id="resetBtn" disabled>
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+            </div>
+
+            <div class="loading" id="loadingIndicator">
+                <div class="spinner"></div>
+                <h3>Sedang menghapus watermark...</h3>
+                <p>Proses ini memerlukan waktu beberapa detik.</p>
+            </div>
+
+            <div class="result" id="resultMessage"></div>
+        </div>
+
+        <div class="main-card">
+            <div class="tutorial-box">
+                <h3 class="tutorial-title"><i class="fas fa-graduation-cap"></i> Cara Menggunakan:</h3>
+                <ol class="tutorial-steps">
+                    <li>Klik "Pilih File" atau seret gambar ke area upload</li>
+                    <li>Tunggu hingga gambar muncul di preview</li>
+                    <li>Klik tombol "Delete Watermark" untuk memulai proses</li>
+                    <li>Tunggu proses selesai (beberapa detik)</li>
+                    <li>Download hasil gambar tanpa watermark</li>
+                </ol>
+            </div>
+        </div>
+
+        <footer>
+            <p>Watermark Remover By Sakayanagi</p>
+        </footer>
+    </div>
+
+    <script src="watermark.js"></script>
+</body>
+</html>
